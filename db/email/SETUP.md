@@ -25,9 +25,9 @@ Source: [Afrihost domain SMTP settings](https://help.afrihost.com/entry/how-to-s
 
 ## Configure the website address
 
-Under [Auth URL configuration](https://supabase.com/dashboard/project/ksdjhmzneffrothktcvb/auth/url-configuration), set Site URL to the ONE public address currently serving the latest production deployment. Do not use localhost or an old deployment ID. If the active address is `https://lope-transport-web-6a57-beta.vercel.app`, use that until your custom domain is serving the same site.
+Set **Site URL** in [Supabase Auth URL configuration](https://supabase.com/dashboard/project/ksdjhmzneffrothktcvb/auth/url-configuration) to `https://www.lopetransport.co.za` (no trailing slash).
 
-Add the exact production URLs `/portal/auth/callback`, `/portal/auth/callback?next=reset-password` and `/portal/auth/confirm` to the Redirect URLs list. Add equivalent URLs for any other production domain you actually use. Keep email confirmation enabled.
+Add the exact allowed recovery redirect `https://www.lopetransport.co.za/portal/auth/callback?next=reset-password` and the signup redirect `https://www.lopetransport.co.za/portal/auth/callback`. The bundled templates link directly to the branded `/portal/auth/confirm` handler using one-time tokens. Keep email confirmation enabled. Supabase templates must be saved separately; deploying this bundle does not change them.
 
 ## Install the branded templates after deploying this update
 
@@ -49,3 +49,17 @@ No live SMTP credential has been supplied or saved by this update. Branded templ
 ## Sender clarification
 
 The account owner confirmed the automated-mail mailbox is no-reply@lopetransport.co.za. The website operations/contact address remains ops@lopetransport.co.za. The Supabase dashboard masks the saved sender address and SMTP username in assistant observations, so their current values have not been independently verified. Confirm both fields match the no-reply mailbox, and that the saved password belongs to that mailbox. No SMTP credential was changed during this check.
+
+## Account activation email (Resend)
+
+When an active administrator changes a client or hauler from **Pending review** (or **Suspended**) to **Active** under Admin → Accounts, the website now sends a branded approval email through Resend. Saving an account that is already active does not send a duplicate message. Changing a package or subscription does not send this email.
+
+Before deploying, add these **server-only** variables in the Vercel project settings (never expose the API key in browser code, GitHub, or chat):
+
+| Variable | Value |
+| --- | --- |
+| `RESEND_API_KEY` | Your Resend API key with permission to send from the verified domain |
+| `RESEND_FROM` | Optional; `Lope Trucking Services <no-reply@lopetransport.co.za>` |
+| `NEXT_PUBLIC_SITE_URL` | `https://www.lopetransport.co.za` |
+
+The `lopetransport.co.za` sending domain must be verified in Resend. If the key is not configured, the account still activates and the admin screen clearly reports that the approval email could not be sent, so the account is never held hostage by an email-provider outage.

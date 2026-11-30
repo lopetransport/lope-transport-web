@@ -20,3 +20,5 @@
 
 .portal-root .p-brand .signature-mark{color:#fff}.portal-root .p-brand .signature-mark>svg{filter:none!important;transform:none!important;width:100%!important;height:100%!important}
 @media(max-width:800px){.portal-root .p-brand b{font-weight:650}.portal-root .p-brand b small{font-size:7px;font-weight:650;line-height:1.25}.portal-root .p-sidebar .p-brand .signature-mark{width:43px;height:29px}.portal-root .p-sidebar .p-brand b small{font-size:6px}}
+
+.portal-root .p-brand .signature-mark > img.lope-symbol{filter:none!important}

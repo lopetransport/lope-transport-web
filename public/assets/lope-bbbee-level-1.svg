@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 208">
+  <defs>
+    <linearGradient id="gold" x2=".85" y2="1">
+      <stop stop-color="#fff1b0"/><stop offset=".48" stop-color="#e2b550"/><stop offset="1" stop-color="#ad7027"/>
+    </linearGradient>
+    <linearGradient id="red" x2="0" y2="1">
+      <stop stop-color="#ae2932"/><stop offset="1" stop-color="#70141d"/>
+    </linearGradient>
+    <path id="star" d="M0-5 1.5-1.6 5-1.5 2.3 1 3.2 4.6 0 2.6-3.2 4.6-2.3 1-5-1.5-1.5-1.6Z"/>
+  </defs>
+  <polygon points="259.00,104.00 249.72,111.06 257.78,119.49 247.51,125.01 254.15,134.59 243.15,138.44 248.21,148.95 236.74,151.02 240.09,162.19 228.44,162.45 230.00,174.00 218.45,172.44 218.19,184.09 207.02,180.74 204.95,192.21 194.44,187.15 190.59,198.15 181.01,191.51 175.49,201.78 167.06,193.72 160.00,203.00 152.94,193.72 144.51,201.78 138.99,191.51 129.41,198.15 125.56,187.15 115.05,192.21 112.98,180.74 101.81,184.09 101.55,172.44 90.00,174.00 91.56,162.45 79.91,162.19 83.26,151.02 71.79,148.95 76.85,138.44 65.85,134.59 72.49,125.01 62.22,119.49 70.28,111.06 61.00,104.00 70.28,96.94 62.22,88.51 72.49,82.99 65.85,73.41 76.85,69.56 71.79,59.05 83.26,56.98 79.91,45.81 91.56,45.55 90.00,34.00 101.55,35.56 101.81,23.91 112.98,27.26 115.05,15.79 125.56,20.85 129.41,9.85 138.99,16.49 144.51,6.22 152.94,14.28 160.00,5.00 167.06,14.28 175.49,6.22 181.01,16.49 190.59,9.85 194.44,20.85 204.95,15.79 207.02,27.26 218.19,23.91 218.45,35.56 230.00,34.00 228.44,45.55 240.09,45.81 236.74,56.98 248.21,59.05 243.15,69.56 254.15,73.41 247.51,82.99 257.78,88.51 249.72,96.94" fill="url(#gold)" stroke="#f6d17b"/>
+  <circle cx="160" cy="104" r="86" fill="#fff7e3" stroke="#56341e" stroke-width="2"/>
+  <circle cx="160" cy="104" r="79" fill="none" stroke="#ad7027" stroke-width="2" stroke-dasharray="1 4" stroke-linecap="round"/>
+  <text x="160" y="73" text-anchor="middle" fill="#42271c" font-family="Arial,sans-serif" font-size="27" font-weight="800" letter-spacing="1.5">B-BBEE</text>
+  <path d="M7 84H313L298 111 313 138H7L22 111Z" fill="url(#red)" stroke="#f0c971" stroke-width="2"/>
+  <path d="M20 89H300M20 133H300" stroke="#f0c971" stroke-opacity=".55"/>
+  <g fill="#ffe49e">
+    <use href="#star" x="40" y="111"/><use href="#star" x="54" y="111"/><use href="#star" x="68" y="111"/>
+    <use href="#star" x="252" y="111"/><use href="#star" x="266" y="111"/><use href="#star" x="280" y="111"/>
+  </g>
+  <text x="160" y="122" text-anchor="middle" fill="#fff9e7" font-family="Arial,sans-serif" font-size="32" font-weight="800" letter-spacing="1">LEVEL 1</text>
+  <text x="160" y="162" text-anchor="middle" fill="#42271c" font-family="Arial,sans-serif" font-size="15" font-weight="800" letter-spacing="1">CONTRIBUTOR</text>
+  <path d="M131 173H189" stroke="#ad7027" stroke-width="1.5"/>
+</svg>
